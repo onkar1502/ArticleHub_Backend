@@ -23,13 +23,13 @@ backend/
 ```
 
 ## 🤖 AI Usage
-- **AI Tools Used**: ChatGPT, Cursor for code generation and API design.
+- **AI Tools Used**: ChatGPT, Antigravity for code generation and architecture.
 - **Where AI Helped**:
   - Initial boilerplate generation for Express and Sequelize.
-  - Designing the RESTful API endpoints for Article CRUD.
-  - Implementing the logic for search and filtering using Sequelize operators.
-  - Architecting the AI Service module for content improvement.
-- **Manual Review**: Handled error response formatting, JWT expiration logic, and refined database relationships manually.
+  - Designing the RESTful API endpoints and database schema.
+  - Refactoring authentication middleware and JWT logic.
+  - Implementing the Gemini AI service integration for content analysis.
+- **Manual Review**: Handled specific error response formatting and refined Sequelize associations manually.
 
 ## 🛠️ Setup Instructions
 1. **Prerequisites**: Node.js, MySQL.
